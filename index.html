@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drawget Support</title>
+  <meta name="description" content="Get help and support for Drawget — the live widget drawing app." />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #1a0a4e 0%, #3d5af1 100%);
+      min-height: 100vh;
+      color: #fff;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .logo {
+      width: 80px;
+      height: 80px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    h1 {
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -1px;
+    }
+
+    .tagline {
+      font-size: 18px;
+      opacity: 0.85;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .card h2 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card p {
+      font-size: 16px;
+      opacity: 0.9;
+      margin-bottom: 12px;
+    }
+
+    .email-button {
+      display: inline-block;
+      background: #fff;
+      color: #1a0a4e;
+      padding: 14px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      margin-top: 12px;
+      transition: transform 0.2s;
+    }
+
+    .email-button:hover {
+      transform: translateY(-2px);
+    }
+
+    .faq-item {
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .faq-question {
+      font-weight: 600;
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .faq-answer {
+      opacity: 0.85;
+      font-size: 15px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      opacity: 0.7;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 32px;
+      }
+
+      .card {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">✏️</div>
+      <h1>Drawget Support</h1>
+      <p class="tagline">We're here to help you get the most out of Drawget</p>
+    </header>
+
+    <div class="card">
+      <h2>📧 Contact Us</h2>
+      <p>Have a question, found a bug, or want to share feedback? We'd love to hear from you. We typically respond within 24–48 hours.</p>
+      <a href="mailto:ak375456@gmail.com" class="email-button">Email Us</a>
+    </div>
+
+    <div class="card">
+      <h2>💡 Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">My widget isn't updating instantly — is something broken?</div>
+        <div class="faq-answer">No, this is normal on iOS. Apple limits how often widgets can refresh to save battery. You'll always get a notification instantly, and your widget will catch up within 1–5 minutes. On Android widgets update in real time.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How do I share a widget with someone?</div>
+        <div class="faq-answer">Open the room you want to share, tap the share icon, and send them the 6-character room code. They enter it in their app to join. That's it!</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How do I cancel my subscription?</div>
+        <div class="faq-answer">On iPhone: Settings → tap your name → Subscriptions → Drawget → Cancel. On Android: Google Play Store → Menu → Subscriptions → Drawget → Cancel. The Lifetime purchase is one-time and never auto-renews.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">I bought premium but it's not active — what do I do?</div>
+        <div class="faq-answer">On iPhone tap "Restore purchases" on the premium screen. On Android premium restores automatically when you sign in with the same Google account. If it still doesn't work, email us with your purchase receipt.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How do I delete my account and data?</div>
+        <div class="faq-answer">Open Drawget → Settings → Request Data Deletion. Copy your UUID and email it to us. We delete all your data within 7 business days.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Is Drawget safe? Do you sell my data?</div>
+        <div class="faq-answer">No ads, no tracking, no data sold to third parties. Your drawings stay between you and the people you choose to share with.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🐛 Report a Bug</h2>
+      <p>Running into a problem? Send us an email with:</p>
+      <p>• What happened<br>• What you expected to happen<br>• Your phone model and OS version<br>• A screenshot if possible</p>
+      <a href="mailto:ak375456@gmail.com?subject=Drawget%20Bug%20Report" class="email-button">Report Bug</a>
+    </div>
+
+    <div class="card">
+      <h2>✨ Feature Requests</h2>
+      <p>Have an idea to make Drawget better? We read every email and prioritize features based on user requests.</p>
+      <a href="mailto:ak375456@gmail.com?subject=Drawget%20Feature%20Request" class="email-button">Suggest a Feature</a>
+    </div>
+
+    <footer>
+      <p>
+        <a href="https://ak375456.github.io/widget-link-privacy-policy/">Privacy Policy</a> ·
+        <a href="https://ak375456.github.io/widgetlink-terms/">Terms of Service</a>
+      </p>
+      <p style="margin-top: 12px;">© 2026 Aftab Fazal Qayum · Made with ❤️ in Pakistan</p>
+    </footer>
+  </div>
+</body>
+</html>
